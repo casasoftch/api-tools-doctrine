@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  annotations:
+    github.com/project-slug: casasoftch/api-tools-doctrine
+  name: api-tools-doctrine
+  description: Casasoft fork of the Laminas API Tools Doctrine module (Doctrine integration for Laminas API Tools).
+  links:
+    - url: https://github.com/casasoftch/api-tools-doctrine
+      title: GitHub Repo
+      icon: github
+spec:
+  type: library
+  lifecycle: production
+  owner: casa-seals
